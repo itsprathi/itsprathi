@@ -37,8 +37,8 @@
 │ ROLE       : Tech Enthusiast / Developer                                     │
 │ STACK      : Java • Python • Web • Android • IoT • Spring Boot               │
 │ CURRENT    : Building, learning, experimenting, breaking, fixing             │
-│ PUBLISHER  : CanoJoy Labs                                                    │
-│ DOMAIN     : canojoy.com                                                     │
+│ PUBLISHER  :         Labs                                                    │
+│ DOMAIN     :         .com                                                     │
 │ SYSTEM     : Linux + terminal + caffeine                                     │
 └──────────────────────────────────────────────────────────────────────────────┘
 ```
